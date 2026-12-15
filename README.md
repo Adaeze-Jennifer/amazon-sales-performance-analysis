@@ -110,8 +110,7 @@ When every category and region performs about the same, there is no obvious winn
 | :--- | :--- |
 | [**images/**](https://github.com/Adaeze-Jennifer/amazon-sales-performance-analysis/tree/main/images) | Folder containing all 5 chart outputs (`01`–`05`) covering sales trends, categories, regions, order quantities, and correlation. |
 | [**Amazon sales performance.ipynb**](https://github.com/Adaeze-Jennifer/amazon-sales-performance-analysis/blob/main/project%20files/amazon_sales_performance.ipynb) | Jupyter Notebook containing data cleaning, exploratory data analysis, and visualizations in Python. |
-| [**README.md**](https://github.com/Adaeze-Jennifer/amazon-sales-performance-analysis/blob/main/README.md
-) | Executive summary, methodology, key findings, business implications, and recommendations. |
+| [**README.md**](https://github.com/Adaeze-Jennifer/amazon-sales-performance-analysis/blob/main/README.md) | Executive summary, methodology, key findings, business implications, and recommendations. |
 
 ### 👤 Contact & Connection
 > **Name** Adaeze Jennifer Onuigbo
