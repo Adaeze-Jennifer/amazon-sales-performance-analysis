@@ -9,7 +9,7 @@ A Python exploratory analysis of 50,000 Amazon sales transactions (January 2022 
 - **Quantity only partly explains revenue:** the correlation between units sold and revenue is 0.59.
 
 ##  🛠Tools
-- `Python` (Pandas, NumPy, Matplotlib, Seaborn),Jupyter Notebook and
+- `Python` (Pandas, NumPy, Matplotlib, Seaborn), Jupyter Notebook and
 - `Excel` (cleaning and validation).
 
 ## ❓Business Problem
@@ -40,7 +40,7 @@ When every category and region performs about the same, there is no obvious winn
 - How do customers buy: what order quantities are typical?
 - What is the relationship between quantity sold and revenue?
 
-## 📈Key Analytical Finings
+## 📈Key Analytical Findings
 | S/N | Area | Result |
 | :---: | :--- | :--- |
 | 1 | **Overall** | **$32,866,573.74** revenue, **149,970** units (about **$657** per order) |
@@ -108,12 +108,17 @@ When every category and region performs about the same, there is no obvious winn
 
 | File / Folder | Description |
 | :--- | :--- |
-| [**Amazon sales performance.ipynb**](https://github.com) | Jupyter Notebook containing data cleaning, exploratory data analysis, and visualizations in Python. |
-| [**images/**](https://github.com) | Folder containing all 5 chart outputs (`01`–`05`) covering sales trends, categories, regions, order quantities, and correlation. |
-| **README.md** | Executive summary, methodology, key findings, business implications, and recommendations. |
+| [**images/**](https://github.com/Adaeze-Jennifer/amazon-sales-performance-analysis/tree/main/images) | Folder containing all 5 chart outputs (`01`–`05`) covering sales trends, categories, regions, order quantities, and correlation. |
+| [**Amazon sales performance.ipynb**](https://github.com/Adaeze-Jennifer/amazon-sales-performance-analysis/blob/main/project%20files/amazon_sales_performance.ipynb) | Jupyter Notebook containing data cleaning, exploratory data analysis, and visualizations in Python. |
+| **README.md**(https://github.com/Adaeze-Jennifer/amazon-sales-performance-analysis/blob/main/README.md
+) | Executive summary, methodology, key findings, business implications, and recommendations. |
+
+### 👤 Contact & Connection
+> **Name** Adaeze Jennifer Onuigbo
+> 
+> **Role** Data Analyst & Business Intelligence Analyst
+> 
+> **Connect** [Email](mailto:adaezeonuigbo15@gmail.com) | [LinkedIn](https://www.linkedin.com/in/adaezeonuigbo) | [GitHub](https://github.com/Adaeze-Jennifer) |
 
 
-## 📒Project Notebook 
-- [**View Full Analysis**](https://github.com/Adaeze-Jennifer/Amazon-Sales-Performance-Analysis-Python-EDA/blob/main/project%20files/Amazon%20sales%20performance.ipynb) - This notebook presents a comprehensive analysis of Amazon sales data using Python.
-- [**View Full Repository**](https://github.com/Adaeze-Jennifer/Amazon-Sales-Performance-Analysis-Python-EDA/tree/main) - Full documentation, insights, and project breakdown.
-- [_Back to Top_](#amazon-sales-performance-analysis-report) - Project overview and documentation
+[↑ Back to Top](#top)
