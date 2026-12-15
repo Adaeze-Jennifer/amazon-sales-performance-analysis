@@ -43,12 +43,12 @@ When every category and region performs about the same, there is no obvious winn
 ## 📈Key Analytical Findings
 | S/N | Area | Result |
 | :---: | :--- | :--- |
-| 1 | **Overall** | **$32,866,573.74** revenue, **149,970** units (about **$657** per order) |
-| 2 | **Trend** | Monthly revenue between **$1.27M** and **$1.45M**, with no steady rise or fall. **January 2023** peak, **February 2023** dip |
-| 3 | **Categories** | **Beauty** $5,550,625, Books $5,484,863, Fashion $5,480,123, Home & Kitchen $5,473,133, Electronics $5,470,594, Sports $5,407,236 |
-| 4 | **Regions** | **Middle East** about $8.30M, North America $8.28M, Asia $8.18M, Europe about $8.11M |
-| 5 | **Order&nbsp;quantity** | Orders split almost exactly evenly across quantities **1 to 5** (about **20%** each) |
-| 6 | **Correlation** | Revenue and quantity sold: **0.59** (moderate positive) |
+| 1 | **Overall** | $32,866,573.74 revenue, 149,970 units (about $657 per order) |
+| 2 | **Trend** | Monthly revenue between $1.27M and $1.45M, with no steady rise or fall. January 2023 peak, **February 2023** dip |
+| 3 | **Categories** | Beauty $5,550,625, Books $5,484,863, Fashion $5,480,123, Home & Kitchen $5,473,133, Electronics $5,470,594, Sports $5,407,236 |
+| 4 | **Regions** | Middle East about $8.30M, North America $8.28M, Asia $8.18M, Europe about $8.11M |
+| 5 | **Order&nbsp;quantity** | Orders split almost exactly evenly across quantities 1 to 5 (about 20% each) |
+| 6 | **Correlation** | Revenue and quantity sold: 0.59 (moderate positive) |
 
 <details>
   <summary><strong>See the charts</strong></summary>
@@ -110,7 +110,7 @@ When every category and region performs about the same, there is no obvious winn
 | :--- | :--- |
 | [**images/**](https://github.com/Adaeze-Jennifer/amazon-sales-performance-analysis/tree/main/images) | Folder containing all 5 chart outputs (`01`–`05`) covering sales trends, categories, regions, order quantities, and correlation. |
 | [**Amazon sales performance.ipynb**](https://github.com/Adaeze-Jennifer/amazon-sales-performance-analysis/blob/main/project%20files/amazon_sales_performance.ipynb) | Jupyter Notebook containing data cleaning, exploratory data analysis, and visualizations in Python. |
-| **README.md**(https://github.com/Adaeze-Jennifer/amazon-sales-performance-analysis/blob/main/README.md
+| [**README.md**](https://github.com/Adaeze-Jennifer/amazon-sales-performance-analysis/blob/main/README.md
 ) | Executive summary, methodology, key findings, business implications, and recommendations. |
 
 ### 👤 Contact & Connection
