@@ -1,100 +1,117 @@
-# 📊 Amazon Sales Performance Analysis Report
-This project analyses over 50,000 Amazon sales transactions from January 2022 to November 2023, covering six product categories across four global regions. The analysis explores key metrics, trends, and relationships to uncover actionable business insights and performance patterns.
+# Amazon Sales Performance Analysis | Python EDA 📊
+A Python exploratory analysis of 50,000 Amazon sales transactions (January 2022 to November 2023) across six product categories and four regions, built to find what drives revenue and where growth can come from.
 
-## 🔍 Overview
-The project focuses on performing Exploratory Data Analysis (EDA) on Amazon sales data using Python. It identifies key patterns in sales performance, revenue distribution, and customer behaviour, with insights communicated through clear and effective data visualisations.
+## 📌Highlights
+- **Total performance:** **$32,866,573.74** in revenue from **149,970** units sold.
+- **Revenue is volatile, not trending:** monthly revenue moved between **$1.27M** and **$1.45M,** peaking in January 2023 and dipping sharply in February 2023.
+- **A balanced portfolio:** all six categories sit within about **$143,000** of each other. Beauty leads at $5.55M and Sports is lowest at $5.41M.
+- **Regions are just as even:** the Middle East (about $8.30M) leads and Europe (about $8.11M) trails, a gap of roughly **$190,000.**
+- **Quantity only partly explains revenue:** the correlation between units sold and revenue is 0.59.
 
-## 📌Objectives
-- Analyse sales performance across regions, categories, and time periods
-- Identify key revenue drivers and high-performing product segments.
-- Uncover trends and patterns in customer purchasing behaviour.
-- Provide data-driven insights to support business decision-making.
+##  🛠Tools
+- `Python` (Pandas, NumPy, Matplotlib, Seaborn),Jupyter Notebook and
+- `Excel` (cleaning and validation).
 
-## ❓Business Questions
-- What is the overall sales performance in terms of total revenue and quantity sold?
-- How do sales trends evolve over time (monthly and yearly patterns)?
-- Which product categories generate the highest revenue?
-- What patterns can be observed in customer purchasing behaviour(order quantities, frequency)?
-- What relationships exist between sales and quantity?
+## ❓Business Problem
+When every category and region performs about the same, there is no obvious winner to back. This project looks for where growth could come from and answers three questions for the business:
+- How is the business performing overall, and how does it change over time?
+- Which categories and regions drive revenue?
+- What do customers buy, and what drives revenue per sale?
 
-## 📚Dataset Description
-- **Source:** Amazon sales dataset containing order-level 50,000 transaction data.
-- **Columns:** order_id, order_date, product_id, product_category, price, disounted_price, discount_percent, quantity_sold, customer_region, total_revenue, payment_method, rating and review_count.
+## 🔍 Project Scope & Methodology
 
-## 🛠Tools & Technologies Used
-- Python (Pandas, Numpy, Matplotlib, Seaborn)
-- Jupyter Notebook
-- Microsoft Excel for data cleaning and data validation.
-  
-## 🧹Data Cleaning Steps
-- Handled missing and incorrect values before importing into pandas.
-- Converted date columns to appropriate datetime formats for analysis
-- Ensured correct data types across all 13 columns.
+| Component | Details |
+| :--- | :--- |
+| **Business&nbsp;case** | Find the revenue drivers and the levers most likely to grow sales. |
+| **Stakeholders** | **Commercial / Sales leadership** (targets and growth), **Category and Product managers** (portfolio and pricing), and **Marketing** (regional campaigns and promotions). |
+| **Measurement&nbsp;plan** | Track total revenue and units sold, monthly revenue, revenue by category and region, the spread of order quantities, and the correlation between quantity and revenue. |
+| **Data&nbsp;preparation** | Cleaned and validated in Excel (missing and incorrect values), then converted date columns to `datetime` in Pandas and checked data types across all 13 columns. |
+| **Data&nbsp;structure** | One row per order (13 columns), covering product, price, discount, quantity, region, payment, revenue, and customer rating fields. |
+| **Analysis&nbsp;&amp;&nbsp;visuals** | Exploratory analysis in Python with 5 charts: sales trend, category performance, regional performance, order quantity distribution, and a correlation heatmap. |
 
-## 📈Key Trends Discovered
-### 1. Overall Performance
-The business generated a total revenue of $32,866,573.74 across 149,970 units sold,
-establishing a strong top-line performance baseline across the analysis period.
- 
-### 2. Sales Trend Over Time
-Monthly revenue fluctuated between $1.27M and $1.45M with no consistent upward or 
-downward trajectory. A significant peak occurred in January 2023, followed by the sharpest dip 
-in February 2023. Sales recovered through mid-2023, then declined again toward year-end. The 
-irregular pattern suggests revenue is driven by seasonal demand or promotional activity rather 
-than steady organic growth.
+## 📚Dataset
+- **Source:** Amazon sales dataset of 50,000 order-level transaction data. Add source link
+- **Columns:** `order_id`, `order_date`, `product_id`, `product_category`, `price`, `disounted_price`, `discount_percent`, `quantity_sold`, `customer_region`, `total_revenue`, `payment_method`, `rating` and `review_count`.
 
+##  ☑️Business questions answered
+- What are total revenue and units sold?
+- How do sales change month to month and year to year?
+- Which product categories earn the most?
+- How do customers buy: what order quantities are typical?
+- What is the relationship between quantity sold and revenue?
+
+## 📈Key Analytical Finings
+| S/N | Area | Result |
+| :---: | :--- | :--- |
+| 1 | **Overall** | **$32,866,573.74** revenue, **149,970** units (about **$657** per order) |
+| 2 | **Trend** | Monthly revenue between **$1.27M** and **$1.45M**, with no steady rise or fall. **January 2023** peak, **February 2023** dip |
+| 3 | **Categories** | **Beauty** $5,550,625, Books $5,484,863, Fashion $5,480,123, Home & Kitchen $5,473,133, Electronics $5,470,594, Sports $5,407,236 |
+| 4 | **Regions** | **Middle East** about $8.30M, North America $8.28M, Asia $8.18M, Europe about $8.11M |
+| 5 | **Order&nbsp;quantity** | Orders split almost exactly evenly across quantities **1 to 5** (about **20%** each) |
+| 6 | **Correlation** | Revenue and quantity sold: **0.59** (moderate positive) |
+
+<details>
+  <summary><strong>See the charts</strong></summary>
+
+### Sales trend	
 ![Sales Trend](images/01_sales_trend.png)
 
-### 3. Category Performance
-All six product categories performed within a narrow revenue band. Beauty led with $5,550,625, 
-followed by Books ($5,484,863), Fashion ($5,480,123), Home & Kitchen ($5,473,133), 
-Electronics ($5,470,594), and Sports at the bottom with $5,407,236. The gap between the highest 
-and lowest categories is only $143,000 indicating a well-diversified, balanced product 
-portfolio with no single dominant category.
-
+### Product category
 ![Product Category](images/02_product_category_performance.png)
-
-### 4. Regional Performance
-The Middle East is the top-performing region with approximately $8.30M in revenue, followed 
-by North America ($8.28M), Asia ($8.18M), and Europe (~$8.11M). The revenue gap across all 
-four regions is approximately $189,500 reflecting a globally balanced customer base with no 
-single region dominating sales.
-
+  
+### Regional performance
 ![Regional Performance](images/03_regional_performance.png)
 
-### 5. Customer Purchasing Behaviour
-Order quantities are distributed almost perfectly even across all five levels — 1 qty (20.1%, 
-10,060 orders), 2 qtys (19.8%, 9,914 orders), 3 qtys (20.1%, 10,026 orders), 4 qtys (20.0%, 9,996 
-orders), and 5 qtys (20.0%, 10,004 orders). Customers show no tendency toward bulk or single
-unit purchasing, suggesting that quantity decisions are driven by individual product need or 
-pricing rather than a consistent buying habit.
-
+### Customer purchasing behaviour
 ![Customer Purchasing Behaviour](images/04_customer_purchasing_behaviour.png)
 
-### 6. Correlation Analysis
-The correlation between total revenue and quantity sold is 0.59.  A moderate positive 
-relationship. While higher quantities sold generally correspond with higher revenue, the 
-moderate score confirms that price per unit and discount levels also significantly influence 
-revenue outcomes.
-
+### Correlation analysis
 ![Correlation Analysis](images/05_correlation_analysis.png)
 
-## 💡Insights & Recommendations
-- Diversification is a strength but also a risk. The near-equal performance across all categories 
-and regions means no single segment can be relied upon as a growth engine. The business needs 
-a deliberate strategy to identify and accelerate its highest-potential segment. 
+</details>
 
-- Seasonal volatility requires attention. The sharp dips in February 2022 and February 2023 
-suggest a recurring post-peak slowdown. Targeted promotions or inventory adjustments during 
-low periods could smooth revenue fluctuations. 
+## 📊Insights & Business Implications
+- **Revenue looks driven by timing, not steady growth.** The swings point to seasonal demand or promotions, so the business is exposed to the dips.
+- **No single category or region is a growth engine.** The balance is a strength, but it also means no segment can be relied on to lead.
+- **Quantity does not fully explain revenue.** With a correlation of 0.59, price per unit and discounts are likely to matter as well.
+- **Customers show no bulk-buying habit.** Quantities are spread evenly, so order size looks driven by individual product need.
 
-- Pricing strategy matters more than volume. Since quantity sold only moderately predicts 
-revenue (0.59), optimising price points and discount strategies will have a greater impact on 
-revenue growth than simply pushing for more units sold. 
+## 💡Recommendations
+1. **Find the highest-potential segment on purpose,** since the numbers do not point to one. Test category and regional campaigns and back whichever responds.
+2. **Plan for the post-peak dip:** use targeted promotions or inventory changes to smooth the February slowdown.
+3. **Test pricing and discount levels,** because quantity alone explains only part of revenue.
+4. **Run targeted campaigns in Europe and Asia,** the two lowest regions, to see if the small gap can be closed.
 
-- Europe and Asia are growth opportunities. Both regions trail the Middle East and North 
-America by a narrow margin. Targeted regional campaigns could close this gap and meaningfully 
-lift overall revenue.
+## ⚠️Limitations
+>[!Note]
+>The distributions are unusually even (quantities at about 20% each, categories within 3% of each other), which can happen with simulated or practice data. Findings are best read as a demonstration of method.
+>
+>The data covers 23 months, so a seasonal pattern cannot be confirmed from two Februaries alone.
+>
+>Correlation shows association, not cause.
+
+## 📂 Repository Structure
+
+```text
+├── images/
+│   ├── 01_sales_trend.png
+│   ├── 02_product_category_performance.png
+│   ├── 03_regional_performance.png
+│   ├── 04_customer_purchasing_behaviour.png
+│   └── 05_correlation_analysis.png
+├── project files/
+│   └── Amazon sales performance.ipynb
+└── README.md
+```
+
+## 📒 Project Files
+
+| File / Folder | Description |
+| :--- | :--- |
+| [**Amazon sales performance.ipynb**](https://github.com) | Jupyter Notebook containing data cleaning, exploratory data analysis, and visualizations in Python. |
+| [**images/**](https://github.com) | Folder containing all 5 chart outputs (`01`–`05`) covering sales trends, categories, regions, order quantities, and correlation. |
+| **README.md** | Executive summary, methodology, key findings, business implications, and recommendations. |
+
 
 ## 📒Project Notebook 
 - [**View Full Analysis**](https://github.com/Adaeze-Jennifer/Amazon-Sales-Performance-Analysis-Python-EDA/blob/main/project%20files/Amazon%20sales%20performance.ipynb) - This notebook presents a comprehensive analysis of Amazon sales data using Python.
