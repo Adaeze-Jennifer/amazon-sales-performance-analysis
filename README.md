@@ -95,6 +95,7 @@ When every category and region performs about the same, there is no obvious winn
 
 ```text
 ├── images/
+│   ├── 00.amazon_sales_summary.png
 │   ├── 01_sales_trend.png
 │   ├── 02_product_category_performance.png
 │   ├── 03_regional_performance.png
@@ -109,7 +110,7 @@ When every category and region performs about the same, there is no obvious winn
 
 | File / Folder | Description |
 | :--- | :--- |
-| [**images/**](https://github.com/Adaeze-Jennifer/amazon-sales-performance-analysis/tree/main/images) | Folder containing all 5 chart outputs (`01`–`05`) covering sales trends, categories, regions, order quantities, and correlation. |
+| [**images/**](https://github.com/Adaeze-Jennifer/amazon-sales-performance-analysis/tree/main/images) | Folder containing all 5 chart outputs (`00`–`05`) covering sales trends, categories, regions, order quantities, and correlation. |
 | [**Amazon sales performance.ipynb**](https://github.com/Adaeze-Jennifer/amazon-sales-performance-analysis/blob/main/project%20files/amazon_sales_performance.ipynb) | Jupyter Notebook containing data cleaning, exploratory data analysis, and visualizations in Python. |
 | [**README.md**](#top) | Executive summary, methodology, key findings, business implications, and recommendations. |
 
