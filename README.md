@@ -1,7 +1,7 @@
 # Amazon Sales Performance Analysis | Python EDA 📊
 A Python exploratory analysis of 50,000 Amazon sales transactions (January 2022 to November 2023) across six product categories and four regions, built to find what drives revenue and where growth can come from.
 
-[!Summary](images/00_amazon_sales_summary)
+[!Summary](images/00_amazon_sales_summary.png)
 ## 📌Highlights
 - **Total performance:** **$32,866,573.74** in revenue from **149,970** units sold.
 - **Revenue is volatile, not trending:** monthly revenue moved between **$1.27M** and **$1.45M,** peaking in January 2023 and dipping sharply in February 2023.
